@@ -1,0 +1,167 @@
+{
+  "n": 10000,
+  "nulos": 0,
+  "duplicados": 0,
+  "original": {
+    "0": 9661,
+    "1": 339
+  },
+  "train_count": {
+    "0": 7729,
+    "1": 271
+  },
+  "test_count": {
+    "0": 1932,
+    "1": 68
+  },
+  "pesos": {
+    "0": 0.51753137533963,
+    "1": 14.760147601476016
+  },
+  "train": {
+    "Exactitud": 0.931625,
+    "Precisión": 0.32878411910669975,
+    "Sensibilidad": 0.977859778597786,
+    "Especificidad": 0.9300038814853151,
+    "F1": 0.4921077065923863,
+    "ROC_AUC": 0.98302721479796,
+    "TN": 7188,
+    "FP": 541,
+    "FN": 6,
+    "TP": 265
+  },
+  "test": {
+    "Exactitud": 0.926,
+    "Precisión": 0.3,
+    "Sensibilidad": 0.8823529411764706,
+    "Especificidad": 0.927536231884058,
+    "F1": 0.44776119402985076,
+    "ROC_AUC": 0.9036277554500062,
+    "TN": 1792,
+    "FP": 140,
+    "FN": 8,
+    "TP": 60
+  },
+  "logistica": {
+    "Exactitud": 0.8245,
+    "Precisión": 0.14177215189873418,
+    "Sensibilidad": 0.8235294117647058,
+    "Especificidad": 0.8245341614906833,
+    "F1": 0.24190064794816415,
+    "ROC_AUC": 0.9069160272804774,
+    "TN": 1593,
+    "FP": 339,
+    "FN": 12,
+    "TP": 56
+  },
+  "depth": 6,
+  "hojas": 36,
+  "cv": [
+    {
+      "profundidad": 2,
+      "F1_medio": 0.2412921329044409
+    },
+    {
+      "profundidad": 3,
+      "F1_medio": 0.38390338278846
+    },
+    {
+      "profundidad": 4,
+      "F1_medio": 0.41797508224838964
+    },
+    {
+      "profundidad": 5,
+      "F1_medio": 0.44446941688001856
+    },
+    {
+      "profundidad": 6,
+      "F1_medio": 0.45591420145529804
+    }
+  ],
+  "importancia": {
+    "Type_H": 0.0,
+    "Type_M": 0.0063921406380228725,
+    "Process temperature [K]": 0.006716611534066965,
+    "Air temperature [K]": 0.03252516438864965,
+    "Tool wear [min]": 0.26370154414132585,
+    "Torque [Nm]": 0.3345820216592567,
+    "Rotational speed [rpm]": 0.356082517638678
+  },
+  "rangos": {
+    "Air temperature [K]": {
+      "min": 295.3,
+      "max": 304.5
+    },
+    "Process temperature [K]": {
+      "min": 305.7,
+      "max": 313.8
+    },
+    "Rotational speed [rpm]": {
+      "min": 1168,
+      "max": 2886
+    },
+    "Torque [Nm]": {
+      "min": 3.8,
+      "max": 76.6
+    },
+    "Tool wear [min]": {
+      "min": 0,
+      "max": 253
+    }
+  },
+  "nuevo": {
+    "Type": "L",
+    "Air temperature [K]": 300.0,
+    "Process temperature [K]": 310.0,
+    "Rotational speed [rpm]": 1300,
+    "Torque [Nm]": 65.0,
+    "Tool wear [min]": 100
+  },
+  "score": 0.0,
+  "clase": 0,
+  "ruta": [
+    {
+      "nodo": 0,
+      "variable": "Rotational speed [rpm]",
+      "valor": 1300.0,
+      "umbral": 1386.5,
+      "rama": "Sí"
+    },
+    {
+      "nodo": 1,
+      "variable": "Air temperature [K]",
+      "valor": 300.0,
+      "umbral": 301.5500030517578,
+      "rama": "Sí"
+    },
+    {
+      "nodo": 2,
+      "variable": "Torque [Nm]",
+      "valor": 65.0,
+      "umbral": 60.04999923706055,
+      "rama": "No"
+    },
+    {
+      "nodo": 12,
+      "variable": "Torque [Nm]",
+      "valor": 65.0,
+      "umbral": 65.0,
+      "rama": "Sí"
+    },
+    {
+      "nodo": 13,
+      "variable": "Tool wear [min]",
+      "valor": 100.0,
+      "umbral": 175.0,
+      "rama": "Sí"
+    },
+    {
+      "nodo": 14,
+      "variable": "Rotational speed [rpm]",
+      "valor": 1300.0,
+      "umbral": 1339.0,
+      "rama": "Sí"
+    }
+  ],
+  "hoja": 15
+}
